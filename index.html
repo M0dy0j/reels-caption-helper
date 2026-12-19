@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مساعد كابشن الريلز</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>مساعد كابشن الريلز</h1>
+    <p class="sub">اختار جو الريل، عدّل الكلام، وانسخ الكابشن مع الهاشتاقات.</p>
+  </header>
+
+  <section>
+    <h2>جو الريل</h2>
+    <div id="moods" class="chips" role="radiogroup" aria-label="جو الريل"></div>
+  </section>
+
+  <section>
+    <h2>اقتراحات</h2>
+    <div id="ideas" class="ideas"></div>
+  </section>
+
+  <section>
+    <h2>الكابشن</h2>
+    <textarea id="caption" rows="5" placeholder="اكتب الكابشن هان..."></textarea>
+    <h2>الهاشتاقات</h2>
+    <div id="tags" class="chips"></div>
+    <p class="counts"><span id="charCount">0</span> / 2200 حرف · <span id="tagCount">0</span> / 30 هاشتاق</p>
+    <p id="warn" class="warn" hidden></p>
+    <button id="copy" type="button">انسخ الكابشن</button>
+    <span id="copied" class="copied" hidden>تم النسخ ✓</span>
+  </section>
+
+  <section class="tip">
+    <h2>أحسن وقت للنشر</h2>
+    <p>من 8 لـ 11 بالليل بتوقيت غزة، والخميس والثلاثاء أول. ابعد عن وقت الظهر.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
